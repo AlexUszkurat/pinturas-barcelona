@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+
+<html class="light" lang="ca"><head>
+<meta charset="utf-8"/>
+<meta content="width=390, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&amp;family=Manrope:wght@300;400;600;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#1E3A8A",
+              surface: "#F7F9FB",
+              secondary: "#475569",
+              tertiary: "#0F172A",
+            },
+            borderRadius: {
+              "DEFAULT": "0.25rem",
+              "lg": "0.5rem",
+              "xl": "0.75rem",
+              "2xl": "1rem",
+              "3xl": "1.5rem",
+              "full": "9999px"
+            },
+            fontFamily: {
+              headline: ["Noto Serif", "serif"],
+              body: ["Manrope", "sans-serif"],
+              label: ["Manrope", "sans-serif"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-nav {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .ghost-border {
+            border-color: rgba(255, 255, 255, 0.15);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-slate-800 antialiased overflow-x-hidden">
+<!-- TopAppBar -->
+<nav class="fixed top-4 left-1/2 -translate-x-1/2 w-[92%] rounded-2xl bg-white/70 backdrop-blur-xl text-blue-900 ghost-border border border-white/15 shadow-[0_20px_40px_rgba(0,35,111,0.06)] flex justify-between items-center px-6 py-3 z-50">
+<a href="index.html" class="text-2xl font-serif tracking-tight text-blue-900 hover:text-primary">Pinturas Barcelona</a>
+<button class="hover:bg-blue-50/50 transition-colors p-2 rounded-xl active:scale-95 duration-200 ease-in-out">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</nav>
+<!-- Page Header Hero -->
+<header class="relative pt-32 pb-20 px-8 bg-gradient-to-br from-primary to-blue-900 text-white overflow-hidden">
+<div class="relative z-10">
+<h1 class="font-headline text-5xl font-bold leading-tight tracking-tight mb-4">Our Services</h1>
+<p class="font-body text-blue-100 text-lg font-light tracking-wide opacity-90">Every wall is a canvas</p>
+</div>
+<!-- Decorative subtle element -->
+<div class="absolute top-0 right-0 w-64 h-64 bg-white/5 rounded-full -translate-y-1/2 translate-x-1/2 blur-3xl"></div>
+</header>
+<!-- Service Cards Section -->
+<main class="relative -mt-10 px-6 space-y-8 pb-20">
+<!-- Interior Painting -->
+<article class="bg-white rounded-3xl p-8 shadow-[0_20px_40px_rgba(0,35,111,0.04)] transition-all">
+<div class="w-full h-48 rounded-2xl mb-6 overflow-hidden bg-slate-100">
+<img class="w-full h-full object-cover" data-alt="minimalist modern living room with pristine white walls and elegant architectural details in soft natural daylight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKxsIyZuKSIGaHk_dB1scvyBtiuUDgYNmlgXdVnml6RZOOxuM6UX3x5JOJjDNHbFcBATneYUlfDE8vBwak6XmFOBpC5V7sFl8VNPTYipKV-kVJF74NC5eplGPLl9Ltt8TihNbizIWNEKnXnhLJpz8bkFiIvjbZAjXZAvXevYw9rNaurOqsQOYP-lQmtHCxHkCIRsNeZ1eNdpr0Y6QFCMi_1S4LdHM8OaDOm5W04PygPLo5ax9GevyOwT-gZAKkjqyw_gb8bqe821s"/>
+</div>
+<h2 class="font-headline text-2xl font-bold text-primary mb-4">Interior Painting</h2>
+<p class="text-secondary text-sm leading-relaxed mb-6">Transforming living spaces with precision and premium non-toxic finishes tailored to your lifestyle.</p>
+<ul class="space-y-3 mb-8">
+<li class="flex items-center gap-3 text-sm text-slate-700">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="check_circle">check_circle</span>
+                    Custom color consultation
+                </li>
+<li class="flex items-center gap-3 text-sm text-slate-700">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="check_circle">check_circle</span>
+                    Walls, ceilings, and precision trim
+                </li>
+<li class="flex items-center gap-3 text-sm text-slate-700">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="check_circle">check_circle</span>
+                    Dust-free preparation techniques
+                </li>
+</ul>
+<div class="flex items-center justify-between pt-6 border-t border-slate-50">
+<span class="text-xs uppercase tracking-widest text-slate-400 font-semibold">From <span class="text-primary text-lg ml-1 font-bold">€450</span></span>
+<button class="px-5 py-2.5 rounded-full border border-blue-100 text-primary text-sm font-bold hover:bg-blue-50 transition-colors">Learn More</button>
+</div>
+</article>
+<!-- Exterior Painting -->
+<article class="bg-white rounded-3xl p-8 shadow-[0_20px_40px_rgba(0,35,111,0.04)]">
+<div class="w-full h-48 rounded-2xl mb-6 overflow-hidden bg-slate-100">
+<img class="w-full h-full object-cover" data-alt="luxury mediterranean villa facade with clean white stucco and elegant balcony details under a clear blue sky" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWuEjv4HYxm0QTIZpysyOQEmIRshaX6WZIeQIUipMTOloglsOoTglkBV-BV8bI-5ykYxkiZ_Lf0dere0nNQ-KAZeTGbKyKogd7r7O04nvkgupuNtI0ycETzNepMrhh8hJnzUE9zNxAT-8T638Gc_ew0lkF4UdMyhixvNv8gGM1C6jV8kdRsxeE-TaS4su5x3cNZfe6D-7ZHg4lFzvm4lYkRRxIndhQvi5qB1JlNg8OWfX5GBSRYV9f18zLC64V-r8zC3SsgN7nqR4"/>
+</div>
+<h2 class="font-headline text-2xl font-bold text-primary mb-4">Exterior Painting</h2>
+<p class="text-secondary text-sm leading-relaxed mb-6">Durable, weather-resistant protection that enhances the curb appeal of your architectural assets.</p>
+<ul class="space-y-3 mb-8">
+<li class="flex items-center gap-3 text-sm text-slate-700">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="check_circle">check_circle</span>
+                    Facades and balcony restoration
+                </li>
+<li class="flex items-center gap-3 text-sm text-slate-700">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="check_circle">check_circle</span>
+                    Weather protection coatings
+                </li>
+<li class="flex items-center gap-3 text-sm text-slate-700">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="check_circle">check_circle</span>
+                    Masonry and brick treatment
+                </li>
+</ul>
+<div class="flex items-center justify-between pt-6 border-t border-slate-50">
+<span class="text-xs uppercase tracking-widest text-slate-400 font-semibold">From <span class="text-primary text-lg ml-1 font-bold">€1,200</span></span>
+<button class="px-5 py-2.5 rounded-full border border-blue-100 text-primary text-sm font-bold hover:bg-blue-50 transition-colors">Learn More</button>
+</div>
+</article>
+<!-- Decorative Finishes -->
+<article class="bg-white rounded-3xl p-8 shadow-[0_20px_40px_rgba(0,35,111,0.04)]">
+<div class="w-full h-48 rounded-2xl mb-6 overflow-hidden bg-slate-100">
+<img class="w-full h-full object-cover" data-alt="close-up of exquisite venetian plaster texture in warm grey tones with soft sheen and artisanal craftsmanship" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUhwAwmePIJlfovL7_k7P-f5USVBjiBOk2kWCGXcXdES7x14fwHyBW3SuLojFwF46w8-4aJ4Y7otYk-M7HaulZ75NA2Yic5yfYmIfckrx7ANnJwz3We876XV87dZAWAfZ555dKVVXedQaXcqmLDhWU-5b58ENVj8bty__1RQFjd8ycdGW_zeRoexV8ZvWEfARzx9uzRY71PjzLwtvJIicptzXiwYKL7phmQTfSeAKZDWUUMuZjSzi7FyrQpPFSkC6g6qmRiD3JOaY"/>
+</div>
+<h2 class="font-headline text-2xl font-bold text-primary mb-4">Decorative Finishes</h2>
+<p class="text-secondary text-sm leading-relaxed mb-6">Artisanal techniques for sophisticated interiors, including plastering and bespoke feature walls.</p>
+<ul class="space-y-3 mb-8">
+<li class="flex items-center gap-3 text-sm text-slate-700">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="check_circle">check_circle</span>
+                    Authentic Venetian plaster
+                </li>
+<li class="flex items-center gap-3 text-sm text-slate-700">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="check_circle">check_circle</span>
+                    Faux finishes and textures
+                </li>
+<li class="flex items-center gap-3 text-sm text-slate-700">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="check_circle">check_circle</span>
+                    Bespoke feature wall design
+                </li>
+</ul>
+<div class="flex items-center justify-between pt-6 border-t border-slate-50">
+<span class="text-xs uppercase tracking-widest text-slate-400 font-semibold">From <span class="text-primary text-lg ml-1 font-bold">€800</span></span>
+<button class="px-5 py-2.5 rounded-full border border-blue-100 text-primary text-sm font-bold hover:bg-blue-50 transition-colors">Learn More</button>
+</div>
+</article>
+<!-- Commercial Painting -->
+<article class="bg-white rounded-3xl p-8 shadow-[0_20px_40px_rgba(0,35,111,0.04)]">
+<div class="w-full h-48 rounded-2xl mb-6 overflow-hidden bg-slate-100">
+<img class="w-full h-full object-cover" data-alt="high-end modern corporate office space with clean lines, glass partitions, and impeccable professional paint finish" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCnRT_cvqlHwkRBPcKiZBvad-WtkE4iB_zrWCbDURIfRDv6D5ilLuIG3Oq-vfYZazZlbE0ssxiGFPzusYyQn2pOeBH5spjZT3Ev2pcZCEu6oQBKuPpP3C8gAdJqjLnR1iOcMpP9NPRSZsLq-lj6JKM9y-QtKpO73-W3_CAPyhk7yqfeXUQaZ-T3bKHsmAOjWGbboy36ozk2Slb7TCDjTxr0-FTZIsORLXGUkX--ErCmUBD9ALeaJzrmmicGhnelWAhueypAja-a44I"/>
+</div>
+<h2 class="font-headline text-2xl font-bold text-primary mb-4">Commercial Painting</h2>
+<p class="text-secondary text-sm leading-relaxed mb-6">Scaling excellence for business environments, from boutique retail to hospitality and corporate headquarters.</p>
+<ul class="space-y-3 mb-8">
+<li class="flex items-center gap-3 text-sm text-slate-700">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="check_circle">check_circle</span>
+                    Offices and retail boutiques
+                </li>
+<li class="flex items-center gap-3 text-sm text-slate-700">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="check_circle">check_circle</span>
+                    Hospitality and restaurants
+                </li>
+<li class="flex items-center gap-3 text-sm text-slate-700">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="check_circle">check_circle</span>
+                    Large-scale project management
+                </li>
+</ul>
+<div class="flex items-center justify-between pt-6 border-t border-slate-50">
+<span class="text-xs uppercase tracking-widest text-slate-400 font-semibold">Request <span class="text-primary text-lg ml-1 font-bold">Quote</span></span>
+<button class="px-5 py-2.5 rounded-full border border-blue-100 text-primary text-sm font-bold hover:bg-blue-50 transition-colors">Learn More</button>
+</div>
+</article>
+<!-- Wood and Metal -->
+<article class="bg-white rounded-3xl p-8 shadow-[0_20px_40px_rgba(0,35,111,0.04)]">
+<div class="w-full h-48 rounded-2xl mb-6 overflow-hidden bg-slate-100">
+<img class="w-full h-full object-cover" data-alt="meticulously restored dark wood door with polished brass handle and classic architectural molding" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfYb2q7OA6IAnaIKucmaol9_7QB1K3z6LzYUqGfh9vfJUVvOvutkrF-lFvdXLOmtGLmEYav0dZ3c0HeH8FoLeq7BamRlAL818wxCrf_3pZL8puIhHvLDZiMvcVoJmzljXSzKBQs1N9iywYRrmzuYreasr7N9RpZFNn1-bNY8JiO9EAXtS-Frx534ogcVo1QDo1Zv70nLSQdhdtyFvv8UDLaHa3xCp54-0Z-Vnr7SPBp6ruaWSZfpTskp6m8AfG3HQwk4ffypDziXM"/>
+</div>
+<h2 class="font-headline text-2xl font-bold text-primary mb-4">Wood and Metal</h2>
+<p class="text-secondary text-sm leading-relaxed mb-6">Expert restoration and protective finishes for heritage woodwork and structural metal elements.</p>
+<ul class="space-y-3 mb-8">
+<li class="flex items-center gap-3 text-sm text-slate-700">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="check_circle">check_circle</span>
+                    Door and shutter restoration
+                </li>
+<li class="flex items-center gap-3 text-sm text-slate-700">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="check_circle">check_circle</span>
+                    Railings and metal furniture
+                </li>
+<li class="flex items-center gap-3 text-sm text-slate-700">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="check_circle">check_circle</span>
+                    High-durability lacquer finishes
+                </li>
+</ul>
+<div class="flex items-center justify-between pt-6 border-t border-slate-50">
+<span class="text-xs uppercase tracking-widest text-slate-400 font-semibold">From <span class="text-primary text-lg ml-1 font-bold">€300</span></span>
+<button class="px-5 py-2.5 rounded-full border border-blue-100 text-primary text-sm font-bold hover:bg-blue-50 transition-colors">Learn More</button>
+</div>
+</article>
+</main>
+<!-- How It Works Section -->
+<section class="bg-surface py-20 px-8">
+<h2 class="font-headline text-4xl font-bold text-primary text-center mb-16">How It Works</h2>
+<div class="relative space-y-12">
+<!-- Vertical Line -->
+<div class="absolute left-6 top-2 bottom-2 w-px bg-blue-100"></div>
+<!-- Step 1 -->
+<div class="relative flex gap-8">
+<div class="z-10 flex-shrink-0 w-12 h-12 rounded-full bg-primary text-white flex items-center justify-center font-bold text-lg shadow-lg">1</div>
+<div>
+<h3 class="font-headline text-xl font-bold text-primary mb-2">Free Consultation</h3>
+<p class="text-slate-500 text-sm leading-relaxed">We visit your space to assess the scope and provide a detailed, no-obligation quote.</p>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="relative flex gap-8">
+<div class="z-10 flex-shrink-0 w-12 h-12 rounded-full bg-white border-2 border-primary text-primary flex items-center justify-center font-bold text-lg shadow-sm">2</div>
+<div>
+<h3 class="font-headline text-xl font-bold text-primary mb-2">Color Selection</h3>
+<p class="text-slate-500 text-sm leading-relaxed">Our experts help you choose the perfect palette and finish for each specific environment.</p>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="relative flex gap-8">
+<div class="z-10 flex-shrink-0 w-12 h-12 rounded-full bg-white border-2 border-primary text-primary flex items-center justify-center font-bold text-lg shadow-sm">3</div>
+<div>
+<h3 class="font-headline text-xl font-bold text-primary mb-2">Professional Painting</h3>
+<p class="text-slate-500 text-sm leading-relaxed">Our team executes with surgical precision, protecting your belongings and ensuring a clean worksite.</p>
+</div>
+</div>
+<!-- Step 4 -->
+<div class="relative flex gap-8">
+<div class="z-10 flex-shrink-0 w-12 h-12 rounded-full bg-white border-2 border-primary text-primary flex items-center justify-center font-bold text-lg shadow-sm">4</div>
+<div>
+<h3 class="font-headline text-xl font-bold text-primary mb-2">Final Inspection</h3>
+<p class="text-slate-500 text-sm leading-relaxed">A walkthrough to ensure every detail meets our standards of excellence and your complete satisfaction.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Bottom CTA -->
+<section class="bg-primary text-white py-16 px-8 text-center rounded-t-[3rem]">
+<h2 class="font-headline text-3xl font-bold mb-6">Get a Quote for Your Project</h2>
+<p class="font-body text-blue-100/80 mb-10 text-sm leading-relaxed">Expert advice and premium craftsmanship for homes and businesses across Barcelona.</p>
+<a href="booking.html"><button class="w-full bg-white text-primary font-bold py-4 rounded-2xl text-lg shadow-xl active:scale-95 transition-transform">
+            Request Free Estimate
+        </button></a>
+</section>
+<!-- Footer -->
+<footer class="bg-slate-950 text-white py-20 px-8">
+<div class="flex flex-col gap-12 border-t border-slate-800/50 pt-12">
+<div>
+<span class="font-serif text-2xl text-blue-100 block mb-4">Pinturas Barcelona</span>
+<p class="text-xs uppercase tracking-[0.2em] text-slate-500 font-label leading-loose">
+                    © 2024 Pinturas Barcelona.<br/>Excel·lència en cada traç.
+                </p>
+</div>
+<div class="flex flex-col gap-4">
+<a class="text-slate-400 hover:text-white transition-all text-xs uppercase tracking-widest font-label" href="#">Instagram</a>
+<a class="text-slate-400 hover:text-white transition-all text-xs uppercase tracking-widest font-label" href="#">LinkedIn</a>
+<a class="text-slate-400 hover:text-white transition-all text-xs uppercase tracking-widest font-label" href="#">Avís Legal</a>
+<a class="text-slate-400 hover:text-white transition-all text-xs uppercase tracking-widest font-label" href="#">Privacitat</a>
+</div>
+</div>
+</footer>
+</body></html>

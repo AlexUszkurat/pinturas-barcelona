@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+
+<html class="light" lang="ca"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&amp;family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#1E3A8A",
+                        surface: "#F7F9FB",
+                        secondary: "#475569",
+                        tertiary: "#0F172A",
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    fontFamily: {
+                        headline: ["Noto Serif", "serif"],
+                        body: ["Manrope", "sans-serif"],
+                        label: ["Manrope", "sans-serif"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; background-color: #F7F9FB; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-tertiary antialiased">
+<!-- TopAppBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/70 dark:bg-slate-900/70 backdrop-blur-xl shadow-[0_20px_40px_rgba(0,35,111,0.06)] flex items-center justify-between px-6 py-4 w-full">
+<div class="flex items-center gap-4">
+<a href="index.html"><span class="material-symbols-outlined text-blue-900 dark:text-blue-400 cursor-pointer active:scale-95 transition-transform duration-200" data-icon="arrow_back">arrow_back</span></a>
+<a href="index.html" class="text-xl font-serif font-bold text-blue-900 dark:text-blue-100 tracking-tight leading-relaxed hover:text-primary">Pinturas Barcelona</a>
+</div>
+<div class="hidden md:flex space-x-6">
+<span class="text-blue-900 dark:text-blue-100 font-bold hover:opacity-80 transition-opacity cursor-pointer">Reserva</span>
+</div>
+</nav>
+<main class="pt-20 pb-32">
+<!-- Page Header -->
+<header class="relative overflow-hidden px-6 py-12 bg-gradient-to-br from-primary to-tertiary text-white mb-8">
+<div class="relative z-10">
+<h1 class="font-headline text-4xl tracking-tight leading-tight mb-2">Book a Consultation</h1>
+<p class="font-body text-blue-100/80 text-sm tracking-wide">Free quotes within 24 hours</p>
+</div>
+<!-- Decorative element -->
+<div class="absolute top-0 right-0 w-64 h-64 bg-white/5 rounded-full -mr-20 -mt-20 blur-3xl"></div>
+</header>
+<!-- Booking Form Section -->
+<section class="px-6 mb-12">
+<div class="bg-white p-8 rounded-xl shadow-[0_20px_40px_rgba(0,35,111,0.06)]">
+<h2 class="font-headline text-2xl text-primary mb-8">Request a Free Quote</h2>
+<form class="space-y-6">
+<div>
+<label class="block font-label text-[10px] uppercase tracking-widest text-secondary font-bold mb-2">Full Name</label>
+<input class="w-full bg-slate-50 border-slate-200/50 border rounded-lg px-4 py-3 focus:ring-1 focus:ring-primary focus:border-primary outline-none transition-all" placeholder="John Doe" type="text"/>
+</div>
+<div class="grid grid-cols-1 gap-6">
+<div>
+<label class="block font-label text-[10px] uppercase tracking-widest text-secondary font-bold mb-2">Phone Number</label>
+<input class="w-full bg-slate-50 border-slate-200/50 border rounded-lg px-4 py-3 focus:ring-1 focus:ring-primary focus:border-primary outline-none transition-all" placeholder="+34 600 000 000" type="tel"/>
+</div>
+<div>
+<label class="block font-label text-[10px] uppercase tracking-widest text-secondary font-bold mb-2">Email Address</label>
+<input class="w-full bg-slate-50 border-slate-200/50 border rounded-lg px-4 py-3 focus:ring-1 focus:ring-primary focus:border-primary outline-none transition-all" placeholder="hello@example.com" type="email"/>
+</div>
+</div>
+<div class="grid grid-cols-1 gap-6">
+<div>
+<label class="block font-label text-[10px] uppercase tracking-widest text-secondary font-bold mb-2">Service Type</label>
+<select class="w-full bg-slate-50 border-slate-200/50 border rounded-lg px-4 py-3 focus:ring-1 focus:ring-primary focus:border-primary outline-none transition-all appearance-none">
+<option>Interior</option>
+<option>Exterior</option>
+<option>Decorative</option>
+<option>Commercial</option>
+<option>Wood and Metal</option>
+</select>
+</div>
+<div>
+<label class="block font-label text-[10px] uppercase tracking-widest text-secondary font-bold mb-2">Property Type</label>
+<select class="w-full bg-slate-50 border-slate-200/50 border rounded-lg px-4 py-3 focus:ring-1 focus:ring-primary focus:border-primary outline-none transition-all appearance-none">
+<option>Apartment</option>
+<option>House / Villa</option>
+<option>Office</option>
+<option>Retail Space</option>
+</select>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div>
+<label class="block font-label text-[10px] uppercase tracking-widest text-secondary font-bold mb-2">Area in sqm</label>
+<input class="w-full bg-slate-50 border-slate-200/50 border rounded-lg px-4 py-3 focus:ring-1 focus:ring-primary focus:border-primary outline-none transition-all" placeholder="80" type="number"/>
+</div>
+<div>
+<label class="block font-label text-[10px] uppercase tracking-widest text-secondary font-bold mb-2">Preferred Date</label>
+<input class="w-full bg-slate-50 border-slate-200/50 border rounded-lg px-4 py-3 focus:ring-1 focus:ring-primary focus:border-primary outline-none transition-all" type="date"/>
+</div>
+</div>
+<div>
+<label class="block font-label text-[10px] uppercase tracking-widest text-secondary font-bold mb-2">Additional Notes</label>
+<textarea class="w-full bg-slate-50 border-slate-200/50 border rounded-lg px-4 py-3 focus:ring-1 focus:ring-primary focus:border-primary outline-none transition-all" placeholder="Tell us more about your project..." rows="4"></textarea>
+</div>
+<button class="w-full bg-primary text-white font-bold py-4 rounded-lg tracking-widest uppercase text-xs hover:opacity-90 active:scale-[0.98] transition-all shadow-lg shadow-blue-900/10" type="submit">
+                        Send Request
+                    </button>
+</form>
+</div>
+</section>
+<!-- Contact Alternatives -->
+<section class="px-6 mb-12">
+<h2 class="font-headline text-2xl text-tertiary mb-6">Prefer to Talk Directly?</h2>
+<div class="grid grid-cols-1 gap-4">
+<div class="flex items-center p-5 bg-white rounded-xl shadow-[0_10px_20px_rgba(0,35,111,0.03)] group hover:translate-y-[-2px] transition-all">
+<div class="w-12 h-12 bg-blue-50 rounded-full flex items-center justify-center text-primary mr-4">
+<span class="material-symbols-outlined" data-icon="call">call</span>
+</div>
+<div>
+<p class="text-[10px] uppercase tracking-widest text-slate-400 font-bold">Call Us</p>
+<p class="font-bold text-tertiary">+34 932 456 789</p>
+</div>
+<span class="material-symbols-outlined ml-auto text-slate-300 group-hover:text-primary transition-colors" data-icon="chevron_right">chevron_right</span>
+</div>
+<div class="flex items-center p-5 bg-white rounded-xl shadow-[0_10px_20px_rgba(0,35,111,0.03)] group hover:translate-y-[-2px] transition-all">
+<div class="w-12 h-12 bg-emerald-50 rounded-full flex items-center justify-center text-emerald-600 mr-4">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+</div>
+<div>
+<p class="text-[10px] uppercase tracking-widest text-slate-400 font-bold">WhatsApp</p>
+<p class="font-bold text-tertiary">+34 655 890 123</p>
+</div>
+<span class="material-symbols-outlined ml-auto text-slate-300 group-hover:text-emerald-600 transition-colors" data-icon="chevron_right">chevron_right</span>
+</div>
+<div class="flex items-center p-5 bg-white rounded-xl shadow-[0_10px_20px_rgba(0,35,111,0.03)] group hover:translate-y-[-2px] transition-all">
+<div class="w-12 h-12 bg-blue-50 rounded-full flex items-center justify-center text-primary mr-4">
+<span class="material-symbols-outlined" data-icon="mail">mail</span>
+</div>
+<div>
+<p class="text-[10px] uppercase tracking-widest text-slate-400 font-bold">Email</p>
+<p class="font-bold text-tertiary">info@pinturasbcn.com</p>
+</div>
+<span class="material-symbols-outlined ml-auto text-slate-300 group-hover:text-primary transition-colors" data-icon="chevron_right">chevron_right</span>
+</div>
+</div>
+</section>
+<!-- Location Section -->
+<section class="px-6 mb-12">
+<h2 class="font-headline text-2xl text-tertiary mb-6">Based in Barcelona</h2>
+<div class="rounded-xl overflow-hidden shadow-[0_20px_40px_rgba(0,35,111,0.06)] bg-white">
+<div class="h-48 w-full bg-slate-200 relative overflow-hidden">
+<img class="w-full h-full object-cover grayscale opacity-80 contrast-125" data-alt="minimalist clean map of barcelona city center with soft blue and grey tones showing main avenues and landmarks" data-location="Barcelona" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgKxA-l05qx72WZez56pqpyrysyuUEL6jAV0l1viAz8UJQOZaz6jPp_-yCgLXC4MFsEAvx78D-BqolLYX8ICbqqX4LYfIj3mLN5pbtWLem8O5_MaLBtdCa6oLMK0Kchq4FjQcbnaJVQallDngplz5TD606TXqQz2OgZODogTWCmW4libLZ-rbH9UWr6cZbH6w6RfwCcfwQ2n8zgy2XM9fmAqHGxSV-YoLvvAnS_KG4XfcDk7sJ_LAeDpC4ZCE2WiphBrIzlCBAeN4"/>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="w-10 h-10 bg-primary/20 rounded-full flex items-center justify-center animate-pulse">
+<div class="w-4 h-4 bg-primary rounded-full border-2 border-white"></div>
+</div>
+</div>
+</div>
+<div class="p-6">
+<p class="font-headline text-lg mb-1">Passatge de Gràcia, 92</p>
+<p class="text-secondary text-sm">08008 Barcelona, Spain</p>
+</div>
+</div>
+</section>
+<!-- Hours Section -->
+<section class="px-6 mb-12">
+<h2 class="font-headline text-2xl text-tertiary mb-6">Business Hours</h2>
+<div class="bg-blue-900/5 rounded-xl p-8 space-y-4">
+<div class="flex justify-between items-center">
+<span class="text-secondary font-medium">Monday — Friday</span>
+<span class="text-primary font-bold">08:00 — 19:00</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-secondary font-medium">Saturday</span>
+<span class="text-primary font-bold">09:00 — 14:00</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-secondary font-medium">Sunday</span>
+<span class="text-slate-400 italic">Closed</span>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pt-3 pb-safe bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl z-50 border-t border-white/10 shadow-[0_-10px_30px_rgba(0,35,111,0.04)]">
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-blue-700 active:translate-y-[-2px] transition-all duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-sans uppercase tracking-widest text-[10px] font-bold mt-1">Inici</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-blue-700 active:translate-y-[-2px] transition-all duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="palette">palette</span>
+<span class="font-sans uppercase tracking-widest text-[10px] font-bold mt-1">Projectes</span>
+</a>
+<a class="flex flex-col items-center justify-center text-blue-900 dark:text-blue-400 relative after:content-[''] after:absolute after:-bottom-1 after:w-1 after:h-1 after:bg-blue-900 after:rounded-full active:translate-y-[-2px] transition-all duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="calendar_today">calendar_today</span>
+<span class="font-sans uppercase tracking-widest text-[10px] font-bold mt-1">Reserva</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-blue-700 active:translate-y-[-2px] transition-all duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="mail">mail</span>
+<span class="font-sans uppercase tracking-widest text-[10px] font-bold mt-1">Contacte</span>
+</a>
+</nav>
+</body></html>
